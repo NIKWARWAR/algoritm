@@ -1,0 +1,17 @@
+python3 1_introduction.py
+
+Создание и связка локального репозитория и удаленного 
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/NIKWARWAR/algoritm.git
+git push -u origin main
+git push
+
+на новом компе
+git clone https://github.com/NIKWARWAR/algoritm.git
+git pull (если не первый раз подтягиваем обновы)
+
+установка python
+winget install Python.Python.3.14
